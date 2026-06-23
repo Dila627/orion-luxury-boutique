@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; frame-src https://maps.google.com https://www.google.com; script-src 'self'">
+  <meta name="description" content="ORION — premium gift boutique in Port Baku Mall, Baku, Azerbaijan. Luxury gifts for men.">
+  <title data-i18n="page_contact_title">ORION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body class="contact-page">
+  <a class="skip-link" href="#main" data-i18n="skip_to_content"></a>
+
+  <header class="header" data-header>
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="nav__brand" href="index.html" aria-label="ORION home">
+        <img class="nav__logo" src="assets/images/logo.png" alt="ORION logo" width="56" height="56">
+        <span class="nav__brand-text">ORION</span>
+      </a>
+
+      <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+      <div class="nav__panel" data-menu-panel>
+        <div class="nav__links">
+          <a class="nav__link " href="index.html" data-i18n="nav_home"></a>
+<a class="nav__link " href="about.html" data-i18n="nav_about"></a>
+<a class="nav__link " href="products.html" data-i18n="nav_products"></a>
+<a class="nav__link nav__link--active" href="contact.html" data-i18n="nav_contact"></a>
+        </div>
+
+        <div class="language" role="group" aria-label="Language selector">
+          <button class="language__btn" type="button" data-lang="az" aria-label="Azərbaycan dili">AZ</button>
+          <span class="language__divider" aria-hidden="true">|</span>
+          <button class="language__btn" type="button" data-lang="ru" aria-label="Русский язык">RU</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero page-hero--contact" aria-labelledby="contact-title">
+      <div class="page-hero__bg" data-parallax></div>
+      <div class="page-hero__content container reveal">
+        <p class="eyebrow" data-i18n="contact_eyebrow"></p>
+        <h1 class="page-hero__title" id="contact-title" data-i18n="contact_title"></h1>
+        <p class="page-hero__text" data-i18n="contact_intro"></p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="contact-layout">
+        <div class="contact-card reveal">
+          <h2 data-i18n="contact_info_title"></h2>
+          <ul class="contact-list">
+            <li><span aria-hidden="true">📍</span><span>151 Neftchiler ave, Baku, Azerbaijan AZ1000</span></li>
+            <li><span aria-hidden="true">📞</span><a href="tel:+994554333357">+994 55 433 33 57</a></li>
+            <li><span aria-hidden="true">🕐</span><span data-i18n="working_hours"></span></li>
+          </ul>
+          <div class="contact-actions">
+            <a class="btn btn--primary" href="https://wa.me/994554333357" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn--outline" href="https://t.me/orionbaku" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
+          <div class="contact-socials">
+            <a href="https://www.instagram.com/orionbaku_boutique" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://wa.me/994554333357" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="https://t.me/orionbaku" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
+        </div>
+
+        <div class="map-card reveal">
+          <iframe
+            title="Port Baku Mall map"
+            src="https://maps.google.com/maps?q=40.3753,49.8353&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <div class="footer__brand">
+        <img class="footer__logo" src="assets/images/logo.png" alt="ORION logo" width="72" height="72" loading="lazy">
+        <p class="footer__name">ORION</p>
+        <p class="footer__tagline" data-i18n="brand_tagline"></p>
+      </div>
+
+      <address class="footer__address">
+        <strong data-i18n="footer_visit"></strong>
+        <span>151 Neftchiler ave, Baku, Azerbaijan AZ1000</span>
+        <a href="tel:+994554333357">+994 55 433 33 57</a>
+      </address>
+
+      <div class="footer__socials" aria-label="Social links">
+        <a href="https://www.instagram.com/orionbaku_boutique" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+        <a href="https://wa.me/994554333357" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">WhatsApp</a>
+        <a href="https://t.me/orionbaku" target="_blank" rel="noopener noreferrer" aria-label="Telegram">Telegram</a>
+      </div>
+    </div>
+    <p class="footer__copy">© 2025 ORION</p>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
